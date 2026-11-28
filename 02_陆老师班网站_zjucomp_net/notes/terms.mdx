@@ -1,0 +1,27 @@
+---
+sidebar_position: 92
+title: 计算机网络术语翻译对照
+description: 一个全面的计算机网络术语翻译与对照参考页面。此页面提供了网络协议的层级分类、常见缩写的全称对照表，以及中英文术语的翻译速查表，旨在帮助学习者快速掌握和理解网络领域的专业词汇。
+---
+import Terms from '@site/src/data/terms.js';
+import { termColumns } from '@site/src/data/terms.js';
+import Trans from '@site/src/data/trans.js';
+import { transColumns } from '@site/src/data/trans.js';
+import { Table } from 'antd';
+import Link from "antd/es/typography/Link";
+
+:::note 提示
+
+点击[英文-中文对照](#英文-中文对照)快速跳转至术语部分，点击缩写链接可跳转至Wikipedia相应页面
+
+:::
+
+以下表格中，层级用于快速定位章节，不一定是特定协议所属的层级，请注意鉴别
+
+### 缩写-全称对照
+
+<Table columns={termColumns} dataSource={Terms} pagination={false} style={{ width: '100%' }} size="small"/>
+
+### 英文-中文对照
+
+<Table columns={transColumns} dataSource={Trans} pagination={false} style={{ width: '100%' }} size="small"/>
